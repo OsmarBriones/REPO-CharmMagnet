@@ -1,4 +1,5 @@
 using CharmCore.Api;
+using CharmMagnet.Domain;
 
 namespace CharmMagnet
 {
@@ -14,6 +15,8 @@ namespace CharmMagnet
 			IntervalSeconds = AddSetting("IntervalSeconds", 1f, 0.25f, 10f, "Seconds between pulls. Every pull moves up to MaxPerCarrier valuables.");
 			MaxPerCarrier = AddSetting("MaxPerCarrier", 1f, 1f, 5f, "How many valuables each Magnet carrier pulls at every pull (whole numbers). Each valuable moved wears the Magnet by WearPercent.");
 		}
+
+		public override string? Description => MagnetText.Describe(Radius.Value);
 
 		/// <summary>The behaviour that holds the per-level state; set by the plugin.</summary>
 		internal CartMagnet? Runtime { get; set; }

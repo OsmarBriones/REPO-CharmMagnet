@@ -24,6 +24,10 @@ Tiny or Small `volumeType`; distance from the cart volume centre <= `Radius`; no
 ### Extraction
 Pulled valuables only count for the haul when the cart is pushed into the extraction room (normal game behaviour: the cart's content is evaluated there). Valuables already inside the extraction room or committed to extraction are never pulled.
 
+## Held description
+
+`MagnetCharm.Description` returns `Domain/MagnetText.Describe(Radius)`; CharmCore shows it while the Magnet is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Settings (AddSetting, host-synchronised and clamped)
 
 | Name | Type, unit | Range | Default | Notes |
@@ -45,7 +49,6 @@ Checked by `CharmMagnet.Tests/GameContractTests.cs`: `ValuableObject.volumeType/
 - Nearest-first order, so the piece closest to the cart goes first.
 - No cooldown veil: the Magnet has no cooldown, wear is per valuable.
 - Carts: the game keeps no registry (`PhysGrabCart` has no static list), so they are searched once and cached (see Runtime hygiene).
-- The RepoKit submodule was not synchronised for this task (it is another repository, off limits).
 
 ## Known limits and NOT verified (nothing was run in the game)
 

@@ -10,6 +10,8 @@ Cart Magnet: while you hold a cart, loose small valuables nearby jump into it, o
 2. Grab a cart and hold it. Every second, one loose Tiny or Small valuable within 6 metres of the cart jumps into it. Pieces you or a friend are holding, pieces already in a cart, pieces inside the extraction room and pieces already committed to extraction are left alone.
 3. Take the valuable out of the pocket and the power stops.
 
+Not sure what it does? Hold the Magnet and a short description appears at the bottom of the screen.
+
 ## Features
 
 - **Cart Magnet:** hold a cart and nearby loose Tiny and Small valuables fly into it, nearest first. The haul only counts once you push the cart into the extraction room, as usual.
